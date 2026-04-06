@@ -4,6 +4,14 @@ This project implements a modern Retrieval-Augmented Generation (RAG) system usi
 
 It is designed as a proof of concept for combining Natural Language Processing (NLP) and hydrological knowledge to build intelligent systems for document analysis and decision support.
 
+# Use Case
+
+This system can be used to:
+
+- explore flood-related scientific articles
+- support hydrological analysis
+- assist in early warning system research
+
 ## What the project does
 
 This RAG system:
@@ -110,6 +118,12 @@ If Q3 understands "that", your memory is working.
 - Do not put your OpenAI key directly in the Python code.
 - Replace the sample TXT and PDF files with your own files if needed.
 - The `results/` folder is included if you want to save outputs later.
+
+## Tech Stack
+Python
+LangChain
+OpenAI API
+FAISS
 
 ## Limitations & Future Work
 

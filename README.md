@@ -4,7 +4,7 @@ This project implements a modern Retrieval-Augmented Generation (RAG) system usi
 
 It is designed as a proof of concept for combining Natural Language Processing (NLP) and hydrological knowledge to build intelligent systems for document analysis and decision support.
 
-# Use Case
+## Use Case
 
 This system can be used to:
 

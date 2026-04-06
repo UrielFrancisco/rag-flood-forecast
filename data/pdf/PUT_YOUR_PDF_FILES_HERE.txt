@@ -1,0 +1,4 @@
+Place your two PDF files in this folder and rename/update the paths in rag_app.py if needed.
+Expected names by default:
+- sample1.pdf
+- sample2.pdf

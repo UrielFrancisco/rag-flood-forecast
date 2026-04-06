@@ -1,0 +1,20 @@
+name: rag_homework
+channels:
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.10
+  - pip
+  - pandas
+  - numpy
+  - pip:
+      - langchain
+      - langchain-openai
+      - langchain-community
+      - langchain-classic
+      - langchain-text-splitters
+      - faiss-cpu
+      - pypdf
+      - tiktoken
+      - python-dotenv

@@ -120,10 +120,10 @@ If Q3 understands "that", your memory is working.
 - The `results/` folder is included if you want to save outputs later.
 
 ## Tech Stack
-Python
-LangChain
-OpenAI API
-FAISS
+- Python (core language)
+- LangChain (RAG pipeline)
+- OpenAI API (LLM + embeddings)
+- FAISS (vector database)
 
 ## Limitations & Future Work
 
